@@ -1,0 +1,9 @@
+{
+  "name": "antigravity-tutor-plugin",
+  "version": "1.0.0",
+  "description": "Transforms the Antigravity agent into a dedicated CS Tutor.",
+  "author": "Vansh",
+  "skills": [
+    "skills/tutor"
+  ]
+}
