@@ -7,7 +7,7 @@ A plugin that adds a dedicated `/tutor` skill to your Antigravity CLI. When invo
 You can install this plugin directly from GitHub using the Antigravity CLI:
 
 ```bash
-agy plugin install <YOUR_GITHUB_REPO_URL>
+agy plugin install https://github.com/lolvansh/antigravity-tutor-plugin
 ```
 
 ## Usage
